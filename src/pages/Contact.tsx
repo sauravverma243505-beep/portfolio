@@ -85,7 +85,7 @@ export default function Contact() {
         <aside className="space-y-6 text-[15px]">
           <div>
             <h3>Email</h3>
-            <a className="link break-all" href={`mailto:${profile.email}`}>
+            <a className="link break-all" href={"mailto:${profile.email}"}>
               reached my Email ↗
             </a>
           </div>
