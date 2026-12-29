@@ -85,17 +85,84 @@ export default function Contact() {
         <aside className="space-y-6 text-[15px]">
           <div>
             <h3>Email</h3>
-            <a className="link break-all" href={`mailto:${profile.email}`}>{profile.email}</a>
+            <a className="link break-all" href={`mailto:${profile.email}`}>
+              reached my Email ↗
+            </a>
           </div>
           <div>
             <h3>GitHub</h3>
-            <a className="link break-all" href={profile.github} target="_blank" rel="noreferrer">{profile.github.replace("https://", "")}</a>
+            <a className="link break-all" href={profile.github} target="_blank" rel="noreferrer">     view my Github profile ↗</a>
           </div>
           <div>
             <h3>LeetCode</h3>
-            <a className="link break-all" href={profile.leetcode} target="_blank" rel="noreferrer">{profile.leetcode.replace("https://", "")}</a>
+            <a className="link break-all" href={profile.leetcode} target="_blank" rel="noreferrer">  view my LeetCode profile ↗</a>
+        
           </div>
+         <div>
+    <h3>My Learning</h3>
+    <a
+      className="link break-all"
+      href="https://coursera.org/verify/83SOTFVZLF43"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      View My Coursera Certificate ↗
+    </a>
+  </div>
+
         </aside>
+
+
+
+{/*         
+<aside className="space-y-6 text-[15px]">
+  <div>
+    <h3>Email</h3>
+    <a
+      className="link break-all"
+      href={`mailto:${profile.email}`}
+    >
+      {profile.email}
+    </a>
+  </div>
+
+  <div>
+    <h3>GitHub</h3>
+    <a
+      className="link break-all"
+      href={profile.github}
+      target="_blank"
+      rel="noreferrer"
+    >
+      {profile.github.replace("https://", "")}
+    </a>
+  </div>
+
+  <div>
+    <h3>LeetCode</h3>
+    <a
+      className="link break-all"
+      href={profile.leetcode}
+      target="_blank"
+      rel="noreferrer"
+    >
+      {profile.leetcode.replace("https://", "")}
+    </a>
+  </div>
+
+  <div>
+    <h3>My Learning</h3>
+    <a
+      className="link break-all"
+      href="https://coursera.org/verify/83SOTFVZLF43"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      View My Coursera Certificate ↗
+    </a>
+  </div>
+</aside> */}
+
       </div>
     </div>
   );
